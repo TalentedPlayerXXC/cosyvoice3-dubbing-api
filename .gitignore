@@ -1,0 +1,29 @@
+# Virtual environment
+cosyvoice3-venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model files
+pretrained_models/
+models/
+*.pt
+*.onnx
+*.safetensors
+*.bin
+
+# Audio output
+output/
+*.wav
+*.mp3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
